@@ -1,0 +1,44 @@
+/* Utility classes for common patterns */
+.section-spacing {
+  @apply pt-[80px] pr-[80px] pb-[80px] pl-[80px];
+}
+
+.section-spacing-large {
+  @apply pt-[110px] pr-[80px] pb-[110px] pl-[80px];
+}
+
+.container-width {
+  @apply w-[1440px];
+}
+
+.text-primary {
+  @apply text-[#15695b];
+}
+
+.bg-primary {
+  @apply bg-[#15695b];
+}
+
+.bg-secondary {
+  @apply bg-[#f3f7f7];
+}
+
+.font-object-sans {
+  @apply font-['Object_Sans'];
+}
+
+.shadow-card {
+  @apply shadow-[0_20px_40px_0_rgba(6,52,45,0.04)];
+}
+
+.border-light {
+  @apply border-[rgba(0,0,0,0.1)];
+}
+
+.text-muted {
+  @apply text-[rgba(0,0,0,0.7)];
+}
+
+.text-light {
+  @apply text-[rgba(0,0,0,0.5)];
+}

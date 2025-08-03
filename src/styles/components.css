@@ -1,0 +1,32 @@
+/* Common component styles */
+.cta-button {
+  @apply transition-all duration-200 hover:opacity-90 focus:ring-2 focus:ring-[#15695b] focus:ring-opacity-50;
+}
+
+.service-card,
+.pricing-card,
+.review-card,
+.blog-card,
+.faq-item {
+  @apply transition-shadow duration-200 hover:shadow-lg;
+}
+
+.nav-link {
+  @apply transition-colors duration-200 hover:text-[#15695b];
+}
+
+.action-button,
+.pricing-button,
+.view-more-button,
+.copy-button {
+  @apply transition-all duration-200 hover:opacity-90 focus:ring-2 focus:ring-[#15695b] focus:ring-opacity-50;
+}
+
+.social-link {
+  @apply transition-all duration-200 hover:bg-[rgba(0,0,0,0.1)];
+}
+
+.footer-nav-link,
+.legal-link {
+  @apply transition-colors duration-200 hover:text-[#15695b];
+}
